@@ -4,11 +4,44 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98430870-b586-4ebf-87ff-021d57c664ff" name="Changes" comment="" />
+    <list default="true" id="98430870-b586-4ebf-87ff-021d57c664ff" name="Changes" comment="init commit">
+      <change afterPath="$PROJECT_DIR$/../javacou2/.idea/javacou2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../javacou2/untitled/untitled.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/data_source_mapping.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/Reservation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/ReservationController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/ReservationEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/ReservationMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/ReservationRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/ReservationSearchFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/ReservationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/ReservationStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/availability/AvailabilityStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/availability/CheckAvailabilityRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/availability/CheckAvailabilityResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/availability/ReservationAvailabilityController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/reservations/availability/ReservationAvailabilityService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/web/ErrorResrponseDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation-system/src/main/java/birukov/kirill/reservation/web/GlobalExceptionHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reservation-system/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/reservation-system/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reservation-system/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/reservation-system/src/main/resources/application.properties" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Enum" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <excluded-from-favorite>
@@ -24,12 +57,21 @@
         </map>
       </branch-storage>
     </excluded-from-favorite>
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/.." value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 6
-}]]></component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="39UQcPcpxwBG3MN3KvNYxawBfHf" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -37,15 +79,79 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.ReservationSystemApplication.executor": "Run",
+    "Explyt Spring.ReservationSystemApplication.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.ReservationSystemApplication.executor": "Run",
+    "git-widget-placeholder": "demo-git",
     "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true"
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/secre/OneDrive/Рабочий стол/reservation-system",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "editing.templates",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
+    ]
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="birukov.kirill.reservation.reservations.availability" />
+      <recent name="birukov.kirill.reservation" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="Spring Boot" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.ReservationSystemApplication">
+    <configuration name="ReservationSystemApplication" type="Spring Boot" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="birukov.kirill.reservation.ReservationSystemApplication" />
+      <module name="reservation-system" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ReservationSystemApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="reservation-system" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="birukov.kirill.reservation.ReservationSystemApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="98430870-b586-4ebf-87ff-021d57c664ff" name="Changes" comment="" />
@@ -53,8 +159,26 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1770748249811</updated>
+      <workItem from="1771534964510" duration="82000" />
+      <workItem from="1771535966388" duration="406000" />
+      <workItem from="1771536988320" duration="302000" />
+      <workItem from="1771537334721" duration="2814000" />
+      <workItem from="1771610757080" duration="6486000" />
+      <workItem from="1771679652482" duration="15400000" />
     </task>
+    <task id="LOCAL-00001" summary="init commit">
+      <option name="closed" value="true" />
+      <created>1770748779977</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1770748779977</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -72,5 +196,13 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="init commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="init commit" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>
